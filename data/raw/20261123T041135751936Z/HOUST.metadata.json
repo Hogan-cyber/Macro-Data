@@ -1,0 +1,12 @@
+{
+  "unit": "Thousands of Units",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted Annual Rate",
+  "source_title": "New Privately-Owned Housing Units Started: Total Units (HOUST)",
+  "source_last_updated": "Nov 18, 2026 7:33 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/HOUST",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST&cosd=1999-01-01&coed=2026-11-23",
+  "retrieved_at_utc": "2026-11-23T04:11:42Z",
+  "sha256": "5a10057b6bd3973524df08c61c5fcfe3815e3ecf6ddedc3d1b1a684308f7ecac"
+}

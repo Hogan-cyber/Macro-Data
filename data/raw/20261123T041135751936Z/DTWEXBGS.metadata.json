@@ -1,0 +1,12 @@
+{
+  "unit": "Index Jan 2006=100",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Nominal Broad U.S. Dollar Index (DTWEXBGS)",
+  "source_last_updated": "Nov 16, 2026 3:17 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=1999-01-01&coed=2026-11-23",
+  "retrieved_at_utc": "2026-11-23T04:11:51Z",
+  "sha256": "542aab261636608b3fb59fc913b8ad9d9767f15c551637b76ee16391d522f5d3"
+}

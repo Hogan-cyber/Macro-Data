@@ -1,0 +1,12 @@
+{
+  "unit": "Index Feb 5, 1971=100",
+  "frequency": "Daily, Close",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "NASDAQ Composite (NASDAQCOM)",
+  "source_last_updated": "Nov 19, 2026 10:39 PM CST",
+  "usage_note": "Third-party copyright: review source terms",
+  "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=1999-01-01&coed=2026-11-23",
+  "retrieved_at_utc": "2026-11-23T04:11:49Z",
+  "sha256": "3648839ef3dbcf8f70f5809f9786fefb736885defaff5c8814ba73b8b78ac66c"
+}

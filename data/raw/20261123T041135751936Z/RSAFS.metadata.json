@@ -1,0 +1,12 @@
+{
+  "unit": "Millions of Dollars",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Advance Retail Sales: Retail Trade and Food Services (RSAFS)",
+  "source_last_updated": "Nov 17, 2026 7:36 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/RSAFS",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=1999-01-01&coed=2026-11-23",
+  "retrieved_at_utc": "2026-11-23T04:11:42Z",
+  "sha256": "c587c5a4b5e0188c3a01576546e3d9fa80ec142ce4466a96c095905bd5555426"
+}

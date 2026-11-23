@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "dataset_version": "53e734059e2989f5ab7e",
-  "generated_at_utc": "2026-11-16T03:22:17Z",
+  "dataset_version": "d4ab5660ba721caf44c7",
+  "generated_at_utc": "2026-11-23T04:12:28Z",
   "countries": [
     "AU",
     "CA",
@@ -18,133 +18,17 @@
     "US"
   ],
   "series_count": 105,
-  "observation_count": 246240,
-  "valid_observation_count": 240418,
+  "observation_count": 246429,
+  "valid_observation_count": 240605,
   "status": "PARTIAL",
   "failures": [
     {
-      "series_id": "WB_JP_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_JP_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_JP_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_GB_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_GB_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_GB_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_DE_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_DE_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_DE_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_FR_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_FR_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_FR_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_CA_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_CA_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_CA_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_AU_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_AU_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_AU_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_KR_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_KR_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_KR_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_IN_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_IN_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_IN_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_CN_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_CN_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_CN_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_HK_GDP_GROWTH",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_HK_CPI_INFLATION",
-      "error": "The read operation timed out"
-    },
-    {
-      "series_id": "WB_HK_UNEMPLOYMENT",
-      "error": "The read operation timed out"
-    },
-    {
       "series_id": "NIFTY50",
       "error": "Source response lost 1 saved dates; retained previous series"
+    },
+    {
+      "series_id": "SSE_COMPOSITE",
+      "error": "Remote end closed connection without response"
     }
   ],
   "limitations": [
@@ -158,48 +42,48 @@
   ],
   "files": {
     "README.txt": {
-      "sha256": "2ac89bdf13961803fef622776a6eec61f783f8684ed0c669a1380b390328c4df",
+      "sha256": "6621b0b97178b92ea64d1b5a8b656397f324a8a61981a884144ee68abbf84993",
       "bytes": 991
     },
     "coverage.csv": {
-      "sha256": "897334d6fc6697fe7d9181a95ceb743641202b34aa4e4f7cf0fa6a19ef91cab7",
-      "bytes": 10941
+      "sha256": "13aec109b84935bb1e8fff92ecc910ef84c26be9600ae9686f747db3f9fd2718",
+      "bytes": 10709
     },
     "dataset.sql.gz": {
-      "sha256": "9ef46a6bad6209cd171d7ac775aa0ae85c7bd5835cf5c6573b0dc73751f5673d",
-      "bytes": 1583376
+      "sha256": "7acdf040a742e755595f0887fa948334e10c698fb2d6e61126977ec5dff36283",
+      "bytes": 1584489
     },
     "dataset.sqlite": {
-      "sha256": "92a65402b1c73f7b312b86be4a60442cecd1cc72c37c9ad24f0c11255d609d52",
-      "bytes": 41512960
+      "sha256": "1c3d69ea1ee95673de578f794aab98c8e72ac09182ae97307184f7ab4e87ba8b",
+      "bytes": 41619456
     },
     "dictionary.csv": {
-      "sha256": "462d184457e3a171f8277535ba32d5a377af807f8319609803e0ebb75710568c",
-      "bytes": 71610
+      "sha256": "a2b92a3ef9dc6560779a4050afd840034f56f63033a40757a4f4581bc652ddee",
+      "bytes": 71383
     },
     "dictionary.json": {
-      "sha256": "56dfd8b89d0d37a39313a50e7417b311459e8af03594690055d92ae25fa6c04e",
-      "bytes": 132313
+      "sha256": "12cb5d45c382ca3bc97c15fab74e3756bf2ebe780463aa14bb8fe10f22a228e5",
+      "bytes": 132086
     },
     "global_macro.xlsx": {
-      "sha256": "f48ee29923207de8075c98463efa0fc3b613b576ec4bc68070023a3f8e26bf06",
-      "bytes": 4691764
+      "sha256": "e961eaef4ac73dfc8926f466ed14b592a9a6b2a4e16f5b2bb6da0219404a2410",
+      "bytes": 4695042
     },
     "observations.csv.gz": {
-      "sha256": "1fcd2ce332e9ba8008be269e60d450041842a1c214dce0721bec4420faf83e4e",
-      "bytes": 1509513
+      "sha256": "00965f14e17c60ff97cf38ccb87d75101ac5c696e221aac7b0a5754ca6281434",
+      "bytes": 1511509
     },
     "observations.jsonl.gz": {
-      "sha256": "25de4a0342f2f5c4db1248d4bfe9eba4ee07a135eaf75daabfa0d5425d9f87e1",
-      "bytes": 1722733
+      "sha256": "490ddff60019974a2a3eb974ef6c818993ab844aec1b6c77411ea6f182c3467a",
+      "bytes": 1724730
     },
     "observations.parquet": {
-      "sha256": "639d888c65b6ac41378909fee1ca2da046d3af1a10ca84b626fff70a7c79bb9b",
-      "bytes": 1748205
+      "sha256": "ed7aad0d3d4bd7186a0d3ac749d5a10ad90e9a1c3b1b59c1bed7e242a47f087c",
+      "bytes": 1741603
     },
     "bundle.zip": {
-      "sha256": "455f7aae16da836c78b747a0340b4934132710f84034950858779426406da3a6",
-      "bytes": 15350597
+      "sha256": "23fe3aa3060ea508e584c99b4c51e1b2d8317f3a02152c83e69f6f9e98a35cf5",
+      "bytes": 15313922
     }
   }
 }
