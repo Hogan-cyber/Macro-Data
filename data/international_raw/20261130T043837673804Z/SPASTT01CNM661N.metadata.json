@@ -1,0 +1,15 @@
+{
+  "unit": "Index 2015=100",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Financial Market: Share Prices for China (SPASTT01CNM661N)",
+  "source_last_updated": "Nov 16, 2026 4:51 PM CST",
+  "usage_note": "OECD citation required; retain source attribution. Monthly observations are period labels, not publication timestamps. No daily benchmark identity is implied.",
+  "source_url": "https://fred.stlouisfed.org/series/SPASTT01CNM661N",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SPASTT01CNM661N&cosd=2000-01-01&coed=2026-11-30",
+  "retrieved_at_utc": "2026-11-30T04:38:40Z",
+  "sha256": "2ab2f36366b2c04baa3fc86d297dea459093117948ccb46f9efca791591f1605",
+  "provider": "FRED",
+  "original_provider": "OECD",
+  "definition": "OECD Financial Market: Share Prices, normalized monthly index (2015=100). This is the OECD country share-price series, not a daily named FTSE/DAX/CAC/TSX/ASX/KOSPI/Nifty/CSI benchmark or total-return index."
+}

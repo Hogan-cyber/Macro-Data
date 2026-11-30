@@ -1,0 +1,12 @@
+{
+  "unit": "Thousands of Units",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted Annual Rate",
+  "source_title": "New Privately-Owned Housing Units Authorized in Permit-Issuing Places: Total Units (PERMIT)",
+  "source_last_updated": "Nov 25, 2026 9:03 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/PERMIT",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PERMIT&cosd=1999-01-01&coed=2026-11-30",
+  "retrieved_at_utc": "2026-11-30T04:38:03Z",
+  "sha256": "070ce97a116407035b45d71a0ebf246cf765f8eb27f09e7265f747793fadfeca"
+}

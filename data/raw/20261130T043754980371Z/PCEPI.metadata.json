@@ -1,0 +1,12 @@
+{
+  "unit": "Index 2017=100",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Personal Consumption Expenditures: Chain-type Price Index (PCEPI)",
+  "source_last_updated": "Nov 25, 2026 7:42 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/PCEPI",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI&cosd=1999-01-01&coed=2026-11-30",
+  "retrieved_at_utc": "2026-11-30T04:37:58Z",
+  "sha256": "596c94b5f440b7b444db4e1f1d3bf9c59107903aaf4801a5ff95c6c7910f8c55"
+}

@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily, 7-Day",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Federal Funds Effective Rate (DFF)",
+  "source_last_updated": "Nov 27, 2026 3:16 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DFF",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=1999-01-01&coed=2026-11-30",
+  "retrieved_at_utc": "2026-11-30T04:38:05Z",
+  "sha256": "5c4127dae54c12455d143e1622b005e4bb6a4f713afb84a909c0f3cfcbef8035"
+}

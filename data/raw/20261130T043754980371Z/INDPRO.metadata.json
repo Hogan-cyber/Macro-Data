@@ -1,0 +1,12 @@
+{
+  "unit": "Index 2022=100",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Industrial Production: Total Index (INDPRO)",
+  "source_last_updated": "Nov 24, 2026 11:07 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=1999-01-01&coed=2026-11-30",
+  "retrieved_at_utc": "2026-11-30T04:38:03Z",
+  "sha256": "c2fc0d8abe4f5eab93ce8164f4d1390666cee3d92ad010bce1149b012b9dc7ea"
+}
