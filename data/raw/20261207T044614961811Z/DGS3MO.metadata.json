@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis (DGS3MO)",
+  "source_last_updated": "Dec 4, 2026 3:16 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:24Z",
+  "sha256": "d3980d53279243af54025d1b5438ac5a878214d8deb0ed5675cf321c2dbdfe3a"
+}

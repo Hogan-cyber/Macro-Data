@@ -1,0 +1,12 @@
+{
+  "unit": "Millions of U.S. Dollars",
+  "frequency": "Weekly, As of Wednesday",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL)",
+  "source_last_updated": "Dec 3, 2026 3:32 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/WALCL",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:36Z",
+  "sha256": "00c8490cfe5cb4d1a92eb0281f89ebb499b391ee819b9b72c4b2344aa2166cd8"
+}

@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily, Close",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "ICE BofA US Corporate Index Option-Adjusted Spread (BAMLC0A0CM)",
+  "source_last_updated": "Dec 4, 2026 9:15 AM CST",
+  "usage_note": "Third-party copyright: review source terms",
+  "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:36Z",
+  "sha256": "a775bde5694465aab966a97c7b12365e79766436de054b0d56e39352c54274f8"
+}

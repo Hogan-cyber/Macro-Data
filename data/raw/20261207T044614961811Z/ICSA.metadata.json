@@ -1,0 +1,12 @@
+{
+  "unit": "Number",
+  "frequency": "Weekly, Ending Saturday",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Initial Claims (ICSA)",
+  "source_last_updated": "Dec 3, 2026 9:07 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/ICSA",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:20Z",
+  "sha256": "9727d3ed287fd357cfbc0c1b3ccbc0c770538b5385da990975b1007059cc1ce8"
+}

@@ -1,0 +1,12 @@
+{
+  "unit": "Dollars per Hour",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Average Hourly Earnings of All Employees, Total Private (CES0500000003)",
+  "source_last_updated": "Dec 4, 2026 7:50 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/CES0500000003",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:21Z",
+  "sha256": "dccaab6f68f81e8e8672895923759d3389204fc12c3d7dfc5ece73a8db47a270"
+}

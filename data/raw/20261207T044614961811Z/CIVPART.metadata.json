@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Labor Force Participation Rate (CIVPART)",
+  "source_last_updated": "Dec 4, 2026 7:49 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/CIVPART",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CIVPART&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:19Z",
+  "sha256": "83dae4366d5da131b628e4df9750396d363fa87906e39df6bbecdcbac77401b9"
+}

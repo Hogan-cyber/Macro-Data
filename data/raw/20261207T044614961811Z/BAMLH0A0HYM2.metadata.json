@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily, Close",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)",
+  "source_last_updated": "Dec 4, 2026 9:21 AM CST",
+  "usage_note": "Third-party copyright: review source terms",
+  "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:36Z",
+  "sha256": "19d7a9596aaeb2973f2fed229aef6fbd0f571084e31ad8925be431900c394a64"
+}

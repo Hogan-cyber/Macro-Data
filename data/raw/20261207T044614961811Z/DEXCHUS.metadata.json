@@ -1,0 +1,12 @@
+{
+  "unit": "Chinese Yuan Renminbi to One U.S. Dollar",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Chinese Yuan Renminbi to U.S. Dollar Spot Exchange Rate (DEXCHUS)",
+  "source_last_updated": "Nov 30, 2026 3:16 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:33Z",
+  "sha256": "f17dfa6974430b2c6ab3c7c5fdf955fb8ed3abe6f9d8c5bd1d88e6ae8594e44c"
+}

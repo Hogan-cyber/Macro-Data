@@ -1,0 +1,12 @@
+{
+  "unit": "Level in Thousands",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Job Openings: Total Nonfarm (JTSJOL)",
+  "source_last_updated": "Dec 1, 2026 9:10 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/JTSJOL",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL&cosd=1999-01-01&coed=2026-12-07",
+  "retrieved_at_utc": "2026-12-07T04:46:20Z",
+  "sha256": "18b1d53fc77699f467ba264d523341e7fdba196dfb2b1fb2aa324a7aa793cbbb"
+}
