@@ -1,0 +1,12 @@
+{
+  "unit": "Index",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "PHLX Semiconductor (NASDAQSOX)",
+  "source_last_updated": "Dec 11, 2026 10:45 PM CST",
+  "usage_note": "Third-party copyright: review source terms",
+  "source_url": "https://fred.stlouisfed.org/series/NASDAQSOX",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQSOX&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:29Z",
+  "sha256": "3d172a00a65a65355cd7438c26e48834495daea78b08ac7f1c120a8c0a767097"
+}

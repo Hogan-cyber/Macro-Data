@@ -1,0 +1,12 @@
+{
+  "unit": "Index",
+  "frequency": "Daily, Close",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "S&P 500 (SP500)",
+  "source_last_updated": "Dec 11, 2026 8:05 PM CST",
+  "usage_note": "Third-party copyright: review source terms",
+  "source_url": "https://fred.stlouisfed.org/series/SP500",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:31Z",
+  "sha256": "cd00d7ea62e190702b45c006879e56c77e4aa45378a2b1f4c07a3b3034bd8afa"
+}

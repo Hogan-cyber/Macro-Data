@@ -1,0 +1,12 @@
+{
+  "unit": "Index 1982-1984=100",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average (CPILFESL)",
+  "source_last_updated": "Dec 10, 2026 8:04 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:07:38Z",
+  "sha256": "1138538e615b33c52ebd917d81198fd3ce5301ffa1a1cdfd477c2421d474264d"
+}

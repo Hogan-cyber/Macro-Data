@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis (DGS30)",
+  "source_last_updated": "Dec 11, 2026 3:16 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DGS30",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:07Z",
+  "sha256": "941b19914e6688f68f6b9d0a67b578232e3a0951ec5ddbfc79613278ad9e02b4"
+}

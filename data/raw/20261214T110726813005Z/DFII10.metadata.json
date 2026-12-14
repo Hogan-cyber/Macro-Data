@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed (DFII10)",
+  "source_last_updated": "Dec 11, 2026 3:16 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DFII10",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:09Z",
+  "sha256": "29e4e3690bd78118e9736aaa1e91f02304d469468aab9290b17a6d6c9481cc52"
+}

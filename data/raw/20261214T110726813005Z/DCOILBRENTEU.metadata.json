@@ -1,0 +1,12 @@
+{
+  "unit": "Dollars per Barrel",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Crude Oil Prices: Brent - Europe (DCOILBRENTEU)",
+  "source_last_updated": "Dec 9, 2026 12:17 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:49Z",
+  "sha256": "bcdd8922ff35121dc1d8ea92ff434666bc0df36d1cdff61dd5fcd4a90b5139fc"
+}

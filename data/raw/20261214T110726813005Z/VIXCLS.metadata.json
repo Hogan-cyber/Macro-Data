@@ -1,0 +1,12 @@
+{
+  "unit": "Index",
+  "frequency": "Daily, Close",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "CBOE Volatility Index: VIX (VIXCLS)",
+  "source_last_updated": "Dec 11, 2026 8:37 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:34Z",
+  "sha256": "46c1f24fc4bbf612c9277fce856176ec67657b3819a1c38c3fc7cdd1b80721f5"
+}

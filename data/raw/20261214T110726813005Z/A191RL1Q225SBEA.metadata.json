@@ -1,0 +1,12 @@
+{
+  "unit": "Percent Change from Preceding Period",
+  "frequency": "Quarterly",
+  "seasonal_adjustment": "Seasonally Adjusted Annual Rate",
+  "source_title": "Real Gross Domestic Product (A191RL1Q225SBEA)",
+  "source_last_updated": "Nov 25, 2026 7:55 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:08:28Z",
+  "sha256": "f07f5b3764be78fa286a5a43534db6998cc750b509e6fa828758b69c743f734c"
+}

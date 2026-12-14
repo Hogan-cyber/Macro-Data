@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Daily",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "source_title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis (DGS5)",
+  "source_last_updated": "Dec 11, 2026 3:16 PM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/DGS5",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:09:00Z",
+  "sha256": "e82bfdbe997cbd319bbb5f42875f6ee2a823da7c63cb993190c2882e0f832c5b"
+}

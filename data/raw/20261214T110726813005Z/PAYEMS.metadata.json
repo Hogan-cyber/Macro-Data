@@ -1,0 +1,12 @@
+{
+  "unit": "Thousands of Persons",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "All Employees, Total Nonfarm (PAYEMS)",
+  "source_last_updated": "Dec 4, 2026 7:50 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:07:58Z",
+  "sha256": "cab7666f2231203c979fafae5b133939598b9c7225e699d1a919adbf8ba55c9b"
+}

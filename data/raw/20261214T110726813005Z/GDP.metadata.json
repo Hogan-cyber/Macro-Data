@@ -1,0 +1,12 @@
+{
+  "unit": "Billions of Dollars",
+  "frequency": "Quarterly",
+  "seasonal_adjustment": "Seasonally Adjusted Annual Rate",
+  "source_title": "Gross Domestic Product (GDP)",
+  "source_last_updated": "Nov 25, 2026 7:57 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/GDP",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:08:26Z",
+  "sha256": "9663e6bab2a494ab55299bfb53a523e811acb76a8abe2d1024771ae7c94cc233"
+}

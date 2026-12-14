@@ -1,0 +1,12 @@
+{
+  "unit": "Number",
+  "frequency": "Weekly, Ending Saturday",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Continued Claims (Insured Unemployment) (CCSA)",
+  "source_last_updated": "Dec 10, 2026 7:34 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/CCSA",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:08:15Z",
+  "sha256": "8797d5ff9d43e33a95a3d34d3e9030090a625fefa54b50ee4245ad9045130cf3"
+}

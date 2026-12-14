@@ -1,8 +1,8 @@
 series_id,country,indicator_zh,asset_class,frequency,first_observation,last_observation,valid_rows,missing_rows,update_status
-CPIAUCSL,US,消费者价格指数（季调）,macro,Monthly,2000-01-01,2026-10-01,321,1,UPDATED
-CPIAUCNS,US,消费者价格指数（未季调）,macro,Monthly,2000-01-01,2026-10-01,321,1,UPDATED
-CPILFESL,US,核心消费者价格指数（季调）,macro,Monthly,2000-01-01,2026-10-01,321,1,UPDATED
-CPILFENS,US,核心消费者价格指数（未季调）,macro,Monthly,2000-01-01,2026-10-01,321,1,UPDATED
+CPIAUCSL,US,消费者价格指数（季调）,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
+CPIAUCNS,US,消费者价格指数（未季调）,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
+CPILFESL,US,核心消费者价格指数（季调）,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
+CPILFENS,US,核心消费者价格指数（未季调）,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
 PCEPI,US,个人消费支出价格指数,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
 PCEPILFE,US,核心个人消费支出价格指数,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
 PPIACO,US,生产者价格指数：所有商品,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
@@ -10,8 +10,8 @@ PAYEMS,US,非农就业总人数,macro,Monthly,2000-01-01,2026-11-01,323,0,UPDATE
 UNRATE,US,失业率 U-3,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
 EMRATIO,US,就业人口比率（16岁及以上）,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
 CIVPART,US,劳动参与率（16岁及以上）,macro,Monthly,2000-01-01,2026-11-01,322,1,UPDATED
-ICSA,US,初次申请失业救济人数,macro,"Weekly, Ending Saturday",2000-01-01,2026-11-28,1405,0,UPDATED
-CCSA,US,持续申请失业救济人数,macro,"Weekly, Ending Saturday",2000-01-01,2026-11-21,1404,0,UPDATED
+ICSA,US,初次申请失业救济人数,macro,"Weekly, Ending Saturday",2000-01-01,2026-12-05,1406,0,UPDATED
+CCSA,US,持续申请失业救济人数,macro,"Weekly, Ending Saturday",2000-01-01,2026-11-28,1405,0,UPDATED
 CES0500000003,US,私人非农就业平均时薪,macro,Monthly,2006-03-01,2026-11-01,249,0,UPDATED
 JTSJOL,US,JOLTS 职位空缺,macro,Monthly,2000-12-01,2026-10-01,311,0,UPDATED
 GDPC1,US,实际国内生产总值,macro,Quarterly,2000-01-01,2026-07-01,107,0,UPDATED
@@ -21,30 +21,30 @@ INDPRO,US,工业生产指数,macro,Monthly,2000-01-01,2026-10-01,322,0,FAILED_RE
 RSAFS,US,零售及餐饮销售额,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
 HOUST,US,新屋开工数量,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
 PERMIT,US,新住宅建筑许可数量,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
-DFF,US,有效联邦基金利率（日频）,macro,"Daily, 7-Day",2000-01-01,2026-12-03,9834,0,UPDATED
-DGS3MO,US,3 个月美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-03,6733,291,UPDATED
-DGS2,US,2 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-03,6733,291,UPDATED
-DGS5,US,5 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-03,6733,291,UPDATED
-DGS10,US,10 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-03,6733,291,UPDATED
-DGS30,US,30 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-03,6733,291,UPDATED
-DFII10,US,10 年通胀保值国债实际收益率,macro,Daily,2003-01-02,2026-12-03,5984,257,UPDATED
-T10Y2Y,US,10 年与 2 年国债收益率差,macro,Daily,2000-01-03,2026-12-04,6734,291,UPDATED
-T10Y3M,US,10 年与 3 个月国债收益率差,macro,Daily,2000-01-03,2026-12-04,6734,291,UPDATED
-NASDAQCOM,US,纳斯达克综合指数,equity_index,"Daily, Close",2000-01-03,2026-12-04,6773,250,UPDATED
-NASDAQ100,US,纳斯达克 100 指数,equity_index,"Daily, Close",2000-01-03,2026-12-04,6773,250,UPDATED
-NASDAQSOX,US,PHLX 半导体指数（SOX）,equity_index,Daily,2004-09-02,2026-12-04,5473,334,UPDATED
-SP500,US,标普 500 指数,equity_index,"Daily, Close",2016-10-27,2026-12-03,2539,97,UPDATED
-VIXCLS,US,CBOE VIX 波动率指数,macro,"Daily, Close",2000-01-03,2026-12-03,6806,218,UPDATED
-DTWEXBGS,US,贸易加权广义美元指数,macro,Daily,2006-01-02,2026-11-27,5240,215,UPDATED
-DEXCHUS,US,人民币兑一美元即期汇率,macro,Daily,2000-01-03,2026-11-23,6743,273,UPDATED
-DCOILWTICO,US,WTI 原油库欣现货价格,macro,Daily,2000-01-04,2026-12-01,6371,651,UPDATED
-DCOILBRENTEU,US,欧洲布伦特原油现货价格,macro,Daily,2000-01-04,2026-12-01,6521,501,UPDATED
+DFF,US,有效联邦基金利率（日频）,macro,"Daily, 7-Day",2000-01-01,2026-12-10,9841,0,UPDATED
+DGS3MO,US,3 个月美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-10,6738,291,UPDATED
+DGS2,US,2 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-10,6738,291,UPDATED
+DGS5,US,5 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-10,6738,291,UPDATED
+DGS10,US,10 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-10,6738,291,UPDATED
+DGS30,US,30 年美债恒定期限收益率,macro,Daily,2000-01-03,2026-12-10,6738,291,UPDATED
+DFII10,US,10 年通胀保值国债实际收益率,macro,Daily,2003-01-02,2026-12-10,5989,257,UPDATED
+T10Y2Y,US,10 年与 2 年国债收益率差,macro,Daily,2000-01-03,2026-12-11,6739,291,UPDATED
+T10Y3M,US,10 年与 3 个月国债收益率差,macro,Daily,2000-01-03,2026-12-11,6739,291,UPDATED
+NASDAQCOM,US,纳斯达克综合指数,equity_index,"Daily, Close",2000-01-03,2026-12-11,6778,250,UPDATED
+NASDAQ100,US,纳斯达克 100 指数,equity_index,"Daily, Close",2000-01-03,2026-12-11,6778,250,UPDATED
+NASDAQSOX,US,PHLX 半导体指数（SOX）,equity_index,Daily,2004-09-02,2026-12-11,5478,334,UPDATED
+SP500,US,标普 500 指数,equity_index,"Daily, Close",2016-10-27,2026-12-11,2545,97,UPDATED
+VIXCLS,US,CBOE VIX 波动率指数,macro,"Daily, Close",2000-01-03,2026-12-10,6811,218,UPDATED
+DTWEXBGS,US,贸易加权广义美元指数,macro,Daily,2006-01-02,2026-12-04,5245,215,UPDATED
+DEXCHUS,US,人民币兑一美元即期汇率,macro,Daily,2000-01-03,2026-12-04,6751,274,UPDATED
+DCOILWTICO,US,WTI 原油库欣现货价格,macro,Daily,2000-01-04,2026-12-08,6376,651,UPDATED
+DCOILBRENTEU,US,欧洲布伦特原油现货价格,macro,Daily,2000-01-04,2026-12-08,6526,501,UPDATED
 M2SL,US,M2 货币供应量,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
-WALCL,US,美联储总资产,macro,"Weekly, As of Wednesday",2002-12-18,2026-12-02,1251,0,UPDATED
-BAMLC0A0CM,US,ICE BofA 美国企业债期权调整利差,macro,"Daily, Close",2023-10-27,2026-12-03,812,9,UPDATED
-BAMLH0A0HYM2,US,ICE BofA 美国高收益债期权调整利差,macro,"Daily, Close",2023-10-27,2026-12-03,813,8,UPDATED
-CPI_YOY,US,CPI 同比（未季调指数计算）,macro,Monthly,2000-01-01,2026-09-01,320,2,UPDATED
-CORE_CPI_YOY,US,核心 CPI 同比（未季调指数计算）,macro,Monthly,2000-01-01,2026-09-01,320,2,UPDATED
+WALCL,US,美联储总资产,macro,"Weekly, As of Wednesday",2002-12-18,2026-12-09,1252,0,UPDATED
+BAMLC0A0CM,US,ICE BofA 美国企业债期权调整利差,macro,"Daily, Close",2023-10-27,2026-12-10,817,9,UPDATED
+BAMLH0A0HYM2,US,ICE BofA 美国高收益债期权调整利差,macro,"Daily, Close",2023-10-27,2026-12-10,818,8,UPDATED
+CPI_YOY,US,CPI 同比（未季调指数计算）,macro,Monthly,2000-01-01,2026-11-01,321,2,UPDATED
+CORE_CPI_YOY,US,核心 CPI 同比（未季调指数计算）,macro,Monthly,2000-01-01,2026-11-01,321,2,UPDATED
 PCE_YOY,US,PCE 价格同比,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
 CORE_PCE_YOY,US,核心 PCE 价格同比,macro,Monthly,2000-01-01,2026-10-01,322,0,UPDATED
 PAYEMS_CHANGE,US,非农就业月度净增人数,macro,Monthly,2000-01-01,2026-11-01,323,0,UPDATED
@@ -87,20 +87,20 @@ WB_CN_UNEMPLOYMENT,CN,中国失业率（ILO 年度模型估计）,macro,Annual,2
 WB_HK_GDP_GROWTH,HK,中国香港实际 GDP 增长（年度）,macro,Annual,2000-01-01,2025-01-01,26,0,UPDATED
 WB_HK_CPI_INFLATION,HK,中国香港消费价格通胀（年度）,macro,Annual,2000-01-01,2025-01-01,26,0,UPDATED
 WB_HK_UNEMPLOYMENT,HK,中国香港失业率（ILO 年度模型估计）,macro,Annual,2000-01-01,2025-01-01,26,0,UPDATED
-HSI,HK,Hang Seng Index,equity_index,"Daily, Close",2000-01-03,2026-12-04,6635,79,UPDATED
-NIKKEI225,JP,Nikkei 225,equity_index,"Daily, Close",2000-01-04,2026-12-04,6593,122,UPDATED
-DAX,DE,DAX gross total return,equity_index,"Daily, Close",2000-01-03,2026-12-04,6839,43,UPDATED
-FTSE100,GB,FTSE 100,equity_index,"Daily, Close",2000-01-04,2026-12-04,6803,50,UPDATED
-CAC40,FR,CAC 40,equity_index,"Daily, Close",2000-01-03,2026-12-04,6883,36,UPDATED
-TSX,CA,S&P/TSX Composite,equity_index,"Daily, Close",2000-01-04,2026-12-04,6764,45,UPDATED
-ASX200,AU,S&P/ASX 200,equity_index,"Daily, Close",2000-01-04,2026-12-04,6806,45,UPDATED
-KOSPI,KR,KOSPI Composite,equity_index,"Daily, Close",2000-01-04,2026-12-04,6630,100,UPDATED
+HSI,HK,Hang Seng Index,equity_index,"Daily, Close",2000-01-03,2026-12-11,6640,79,UPDATED
+NIKKEI225,JP,Nikkei 225,equity_index,"Daily, Close",2000-01-04,2026-12-11,6598,122,UPDATED
+DAX,DE,DAX gross total return,equity_index,"Daily, Close",2000-01-03,2026-12-11,6844,43,UPDATED
+FTSE100,GB,FTSE 100,equity_index,"Daily, Close",2000-01-04,2026-12-11,6808,50,UPDATED
+CAC40,FR,CAC 40,equity_index,"Daily, Close",2000-01-03,2026-12-11,6888,36,UPDATED
+TSX,CA,S&P/TSX Composite,equity_index,"Daily, Close",2000-01-04,2026-12-11,6769,45,UPDATED
+ASX200,AU,S&P/ASX 200,equity_index,"Daily, Close",2000-01-04,2026-12-11,6811,45,UPDATED
+KOSPI,KR,KOSPI Composite,equity_index,"Daily, Close",2000-01-04,2026-12-11,6635,100,UPDATED
 NIFTY50,IN,NIFTY 50,equity_index,"Daily, Close",2007-09-17,2026-11-08,4697,31,FAILED_RETAINED
-STI,SG,Straits Times Index,equity_index,"Daily, Close",2000-01-03,2026-12-04,6742,76,UPDATED
-TAIEX,TW,Taiwan Capitalization Weighted Index,equity_index,"Daily, Close",2000-01-04,2026-12-04,6601,98,UPDATED
-DJIA,US,Dow Jones Industrial Average,equity_index,"Daily, Close",2000-01-03,2026-12-04,6772,0,UPDATED
-CSI300,CN,CSI 300,equity_index,"Daily, Close",2005-01-04,2026-11-27,5319,0,FAILED_RETAINED
-CSI500,CN,CSI 500,equity_index,"Daily, Close",2005-01-04,2026-11-27,5319,0,FAILED_RETAINED
-CSI1000,CN,CSI 1000,equity_index,"Daily, Close",2005-01-04,2026-11-27,5319,0,FAILED_RETAINED
-SSE_COMPOSITE,CN,Shanghai Composite,equity_index,"Daily, Close",2000-01-04,2026-11-27,6519,0,FAILED_RETAINED
+STI,SG,Straits Times Index,equity_index,"Daily, Close",2000-01-03,2026-12-11,6747,76,UPDATED
+TAIEX,TW,Taiwan Capitalization Weighted Index,equity_index,"Daily, Close",2000-01-04,2026-12-11,6606,98,UPDATED
+DJIA,US,Dow Jones Industrial Average,equity_index,"Daily, Close",2000-01-03,2026-12-11,6777,0,UPDATED
+CSI300,CN,CSI 300,equity_index,"Daily, Close",2005-01-04,2026-12-11,5329,0,UPDATED
+CSI500,CN,CSI 500,equity_index,"Daily, Close",2005-01-04,2026-12-11,5329,0,UPDATED
+CSI1000,CN,CSI 1000,equity_index,"Daily, Close",2005-01-04,2026-12-11,5329,0,UPDATED
+SSE_COMPOSITE,CN,Shanghai Composite,equity_index,"Daily, Close",2000-01-04,2026-12-11,6529,0,UPDATED
 SZSE_COMPONENT,CN,Shenzhen Component,equity_index,"Daily, Close",2000-01-04,2026-11-27,6519,0,FAILED_RETAINED

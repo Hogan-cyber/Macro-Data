@@ -1,0 +1,12 @@
+{
+  "unit": "Percent",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Employment-Population Ratio (EMRATIO)",
+  "source_last_updated": "Dec 4, 2026 7:50 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/EMRATIO",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EMRATIO&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:08:06Z",
+  "sha256": "75a42a1a3523f0a1c050b3ba18438566d9059e14b5e8f93dc2bcdd501ea974b3"
+}

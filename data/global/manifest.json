@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "dataset_version": "118682a22b8f91a7eb1b",
-  "generated_at_utc": "2026-12-07T04:47:16Z",
+  "dataset_version": "d3ea2512c762191d095b",
+  "generated_at_utc": "2026-12-14T11:11:02Z",
   "countries": [
     "AU",
     "CA",
@@ -18,8 +18,8 @@
     "US"
   ],
   "series_count": 105,
-  "observation_count": 246786,
-  "valid_observation_count": 240950,
+  "observation_count": 246997,
+  "valid_observation_count": 241160,
   "status": "PARTIAL",
   "failures": [
     {
@@ -29,22 +29,6 @@
     {
       "series_id": "NIFTY50",
       "error": "Source response lost 1 saved dates; retained previous series"
-    },
-    {
-      "series_id": "CSI300",
-      "error": "Remote end closed connection without response"
-    },
-    {
-      "series_id": "CSI500",
-      "error": "Remote end closed connection without response"
-    },
-    {
-      "series_id": "CSI1000",
-      "error": "Remote end closed connection without response"
-    },
-    {
-      "series_id": "SSE_COMPOSITE",
-      "error": "Remote end closed connection without response"
     },
     {
       "series_id": "SZSE_COMPONENT",
@@ -62,48 +46,48 @@
   ],
   "files": {
     "README.txt": {
-      "sha256": "21d22b7435a58682303bfd777dbe6f7b186bf197c044f35a2d74ecbd54bdf2ff",
+      "sha256": "a40875a1432e367972603c52f483a6e031a4de50e1c988c8021dd4407b7dd12c",
       "bytes": 991
     },
     "coverage.csv": {
-      "sha256": "e2d2e439fe9093a24d43e86401fefa32fefed0a82fe09df6a714ad3c14974ec2",
-      "bytes": 10749
+      "sha256": "e25bf37eb02aed292ac16528a4919b42fd9914ac6c19ccb15e763def33eac294",
+      "bytes": 10717
     },
     "dataset.sql.gz": {
-      "sha256": "22b412a892a1d7e93ec05f8052f5c7f07d4107626edef7e7af12e1e73b3a55ec",
-      "bytes": 1586805
+      "sha256": "419c9a1a44de0792230c2fc916ba4a62207a92c907a228425805896c3b52f26f",
+      "bytes": 1587793
     },
     "dataset.sqlite": {
-      "sha256": "f6b49be5a4c2c30135bdab7eaa4b36ba500af515a6311bb9fb8b27da5c98f6c4",
-      "bytes": 41865216
+      "sha256": "5d1d722cf3c341ca091bbd7f554c12aeff97e642eb88c1e752ff3a03b158319a",
+      "bytes": 41693184
     },
     "dictionary.csv": {
-      "sha256": "f9413fc0500f54493cc96200ec3a214bb6234aec219267293906c03bbf929eb2",
-      "bytes": 71402
+      "sha256": "84b3209a202b27699ed34a78317638d5346260241cf23f3e7f5e4d96292c0e75",
+      "bytes": 71386
     },
     "dictionary.json": {
-      "sha256": "97d2d06278c597769dc2844662588f9c6a5cd449eae770b18d2ea89b6c273761",
-      "bytes": 132105
+      "sha256": "523df16f8146fb2a39e6634df123e060755a4e7cabfab8e14bda6edd8abd48b7",
+      "bytes": 132089
     },
     "global_macro.xlsx": {
-      "sha256": "06725af3551d0e9b8136095bb89b285b73802e2817c40ccb27da2e5ae942666c",
-      "bytes": 4701819
+      "sha256": "fe0017f0088d4460e337409326a454e2f8dc7108b4ce9ff5cef5ac1f1bd5eead",
+      "bytes": 4705667
     },
     "observations.csv.gz": {
-      "sha256": "88ca12cc9a96eff4fd1db74060d127d4f41b1def623e9e5cd5348d6237d6cc71",
-      "bytes": 1513767
+      "sha256": "f3a761fc0bfc21822524b7bba23d30613c72daf2ac05bd2f2c625f7d0371ca13",
+      "bytes": 1514771
     },
     "observations.jsonl.gz": {
-      "sha256": "e58c6e4b2d03b6259a9e3690bcc3e62d10c1234e3891c88b34263fc14946ee2c",
-      "bytes": 1729881
+      "sha256": "1ddcad61c9e407676896867a32d53828b8226355ebb8019689047a8b40df4ef9",
+      "bytes": 1727666
     },
     "observations.parquet": {
-      "sha256": "68a334e052ffde5071a158b03e85c05613e31409ce8f56eb2c1d5a4111616dd3",
-      "bytes": 1750956
+      "sha256": "057e4f960b480f9d3bdb5b99604597d2c8b418c3b12bb35172d5097ac8395127",
+      "bytes": 1749078
     },
     "bundle.zip": {
-      "sha256": "f8316fb8d76782f4479b5be4f1d2f1e798d52a8ad999c00dc05a160ec049de82",
-      "bytes": 15330215
+      "sha256": "ce198567ec3adb9a2f3fc33dc262ffba9019a333e5085090f1836187b12be1eb",
+      "bytes": 15397357
     }
   }
 }

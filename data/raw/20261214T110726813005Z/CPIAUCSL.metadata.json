@@ -1,0 +1,12 @@
+{
+  "unit": "Index 1982-1984=100",
+  "frequency": "Monthly",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average (CPIAUCSL)",
+  "source_last_updated": "Dec 10, 2026 8:03 AM CST",
+  "usage_note": "Review original source terms",
+  "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+  "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=1999-01-01&coed=2026-12-14",
+  "retrieved_at_utc": "2026-12-14T11:07:38Z",
+  "sha256": "7cc7b0d0587f319cb565e929fa42dc1bc668ed72a2117629be3ac813dc02a0f4"
+}
