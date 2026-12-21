@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "dataset_version": "d3ea2512c762191d095b",
-  "generated_at_utc": "2026-12-14T11:11:02Z",
+  "dataset_version": "bf3883b583c5b0e2ad81",
+  "generated_at_utc": "2026-12-21T02:56:42Z",
   "countries": [
     "AU",
     "CA",
@@ -18,21 +18,213 @@
     "US"
   ],
   "series_count": 105,
-  "observation_count": 246997,
-  "valid_observation_count": 241160,
+  "observation_count": 247093,
+  "valid_observation_count": 241256,
   "status": "PARTIAL",
   "failures": [
     {
+      "series_id": "CPIAUCNS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "CPILFESL",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "CPILFENS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "PCEPI",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "PCEPILFE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "PPIACO",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "PAYEMS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "UNRATE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "EMRATIO",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "CIVPART",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "ICSA",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "CCSA",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "CES0500000003",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "JTSJOL",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "GDPC1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "GDP",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "A191RL1Q225SBEA",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "series_id": "INDPRO",
-      "error": "Source unit changed; previous series retained for review"
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "RSAFS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "HOUST",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "PERMIT",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DFF",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DGS3MO",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DGS2",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DGS5",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DGS10",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DGS30",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DFII10",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "T10Y2Y",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "T10Y3M",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "NASDAQCOM",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "NASDAQ100",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "NASDAQSOX",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SP500",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "VIXCLS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DTWEXBGS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DCOILWTICO",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "DEXCHUS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "BAMLC0A0CM",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01JPM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01GBM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01DEM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01FRM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01CAM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01AUM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01KRM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01INM661N",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "series_id": "SPASTT01CNM661N",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "series_id": "NIFTY50",
       "error": "Source response lost 1 saved dates; retained previous series"
-    },
-    {
-      "series_id": "SZSE_COMPONENT",
-      "error": "Remote end closed connection without response"
     }
   ],
   "limitations": [
@@ -46,48 +238,48 @@
   ],
   "files": {
     "README.txt": {
-      "sha256": "a40875a1432e367972603c52f483a6e031a4de50e1c988c8021dd4407b7dd12c",
+      "sha256": "20e577fe36f03e6640f31454dbf085f6a1a4873552c6db8d35c22d9016646145",
       "bytes": 991
     },
     "coverage.csv": {
-      "sha256": "e25bf37eb02aed292ac16528a4919b42fd9914ac6c19ccb15e763def33eac294",
-      "bytes": 10717
+      "sha256": "3bd7eff602c8211017ee5986f0a537a9be57c1c1bac2c6a9de8c4f0e7c0a09b3",
+      "bytes": 11141
     },
     "dataset.sql.gz": {
-      "sha256": "419c9a1a44de0792230c2fc916ba4a62207a92c907a228425805896c3b52f26f",
-      "bytes": 1587793
+      "sha256": "d06f2bedfc54ed07b2d3aef103c5a08a2736e681886e789f04eb7c1793278c30",
+      "bytes": 1595737
     },
     "dataset.sqlite": {
-      "sha256": "5d1d722cf3c341ca091bbd7f554c12aeff97e642eb88c1e752ff3a03b158319a",
-      "bytes": 41693184
+      "sha256": "fb427adc32b1a86dd9d63bb92f570b5d63ae7aba8eab15e75620ad9bd704e3c3",
+      "bytes": 42741760
     },
     "dictionary.csv": {
-      "sha256": "84b3209a202b27699ed34a78317638d5346260241cf23f3e7f5e4d96292c0e75",
-      "bytes": 71386
+      "sha256": "acafc892c8d0982d6a5ed45d52935dd16b72d0a845db700ba5f798ef65f2263c",
+      "bytes": 71810
     },
     "dictionary.json": {
-      "sha256": "523df16f8146fb2a39e6634df123e060755a4e7cabfab8e14bda6edd8abd48b7",
-      "bytes": 132089
+      "sha256": "52c4b8606e8d0b60b2ad4642bf9ac3dfb631815a7c7ac1f2a761207308cfe8e7",
+      "bytes": 132513
     },
     "global_macro.xlsx": {
-      "sha256": "fe0017f0088d4460e337409326a454e2f8dc7108b4ce9ff5cef5ac1f1bd5eead",
-      "bytes": 4705667
+      "sha256": "9443735b54a87bb7b190d167b3cef03da3e6ddb9b8252af4b3e8e7a628716bc5",
+      "bytes": 4708119
     },
     "observations.csv.gz": {
-      "sha256": "f3a761fc0bfc21822524b7bba23d30613c72daf2ac05bd2f2c625f7d0371ca13",
-      "bytes": 1514771
+      "sha256": "b53d81822fbb872c307f129b3ca361d592ff6033198ea79d27398c5ea50c3556",
+      "bytes": 1520341
     },
     "observations.jsonl.gz": {
-      "sha256": "1ddcad61c9e407676896867a32d53828b8226355ebb8019689047a8b40df4ef9",
-      "bytes": 1727666
+      "sha256": "d8fe640c48ff269b2bbb55e6ce3fa692777ea0ec64383cdc307cc9dc00428d5c",
+      "bytes": 1749242
     },
     "observations.parquet": {
-      "sha256": "057e4f960b480f9d3bdb5b99604597d2c8b418c3b12bb35172d5097ac8395127",
-      "bytes": 1749078
+      "sha256": "323f0c131cfe101d74b247fb8c9de9cc0fc5c77a1d017f70954df3ab0e836c1e",
+      "bytes": 1749109
     },
     "bundle.zip": {
-      "sha256": "ce198567ec3adb9a2f3fc33dc262ffba9019a333e5085090f1836187b12be1eb",
-      "bytes": 15397357
+      "sha256": "2ee052cb567931e17ae99a8fe07ee3b50c3745219721727774357518475e3bbc",
+      "bytes": 15407526
     }
   }
 }

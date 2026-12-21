@@ -1,6 +1,6 @@
 Global macro and equity research dataset
-Version: d3ea2512c762191d095b
-Generated: 2026-12-14T11:11:02Z
+Version: bf3883b583c5b0e2ad81
+Generated: 2026-12-21T02:56:42Z
 Latest-revised observations, not complete historical point-in-time data.
 date identifies the observation period, NOT the publication date. release_date is NULL when unverified.
 Raw frequencies and units are retained. No interpolation, winsorization, forward-fill or automatic frequency conversion.
